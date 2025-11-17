@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <title>Kantin Digital</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>Kantin Digital</h1>
+        <p>Pilih menu dan lakukan pemesanan dengan mudah.</p>
+    </header>
+
+    <section class="menu">
+        <h2>Daftar Menu</h2>
+
+        <div class="menu-list">
+            <div class="card">
+                <h3>Nasi Goreng</h3>
+                <p>Rp 12.000</p>
+                <button onclick="addToCart('Nasi Goreng', 12000)">Pesan</button>
+            </div>
+
+            <div class="card">
+                <h3>Mie Goreng</h3>
+                <p>Rp 10.000</p>
+                <button onclick="addToCart('Mie Goreng', 10000)">Pesan</button>
+            </div>
+
+            <div class="card">
+                <h3>Es Teh</h3>
+                <p>Rp 4.000</p>
+                <button onclick="addToCart('Es Teh', 4000)">Pesan</button>
+            </div>
+        </div>
+    </section>
+
+    <section class="cart">
+        <h2>Keranjang Pesanan</h2>
+
+        <ul id="cartList"></ul>
+
+        <div class="total-box">
+            Total: Rp <span id="total">0</span>
+        </div>
+
+        <button class="checkout" onclick="checkout()">Checkout</button>
+    </section>
+
+    <script src="app.js"></script>
+</body>
+</html>
